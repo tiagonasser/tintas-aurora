@@ -19,7 +19,3 @@ SELECT p.produto_id, p.nome
 FROM produtos p
 LEFT JOIN vendas v ON v.produto_id = p.produto_id
 WHERE v.produto_id IS NULL;
-
--- nenhum produto encalhado: catálogo gira inteiro
-
-SELECT p.produto_id, p.nome
