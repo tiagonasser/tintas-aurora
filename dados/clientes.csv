@@ -1,0 +1,301 @@
+﻿cliente_id;nome;tipo_pessoa;cidade;uf;data_cadastro
+1;Diego Ribeiro;PF;Goiania;GO;2024-10-08
+2;Henrique Souza;PF;Belo Horizonte;MG;2024-04-14
+3;Construtora Rocha Ltda;PJ;Goiania;GO;2024-03-30
+4;Nelson Ribeiro;PF;Manaus;AM;2024-01-31
+5;Gabriela Almeida;PF;Campinas;SP;2025-06-01
+6;Pinturas Rocha Ltda;PJ;Manaus;AM;2024-07-22
+7;Ursula Teixeira;PF;Brasilia;DF;2025-07-12
+8;Henrique Barbosa;PF;Salvador;BA;2025-08-26
+9;Pinturas Souza Ltda;PJ;Curitiba;PR;2025-03-08
+10;Isabela Souza;PF;Porto Alegre;RS;2024-08-08
+11;Diego Lima;PF;Porto Alegre;RS;2025-01-24
+12;Construcoes Costa Ltda;PJ;Campinas;SP;2025-09-10
+13;Zelia Ribeiro;PF;Curitiba;PR;2025-04-15
+14;Diego Martins;PF;Fortaleza;CE;2024-03-21
+15;Construcoes Mendes Ltda;PJ;Fortaleza;CE;2025-09-25
+16;Sofia Almeida;PF;Porto Alegre;RS;2024-03-12
+17;Vitor Almeida;PF;Sao Paulo;SP;2024-10-23
+18;Reformas Lima Ltda;PJ;Campinas;SP;2025-01-24
+19;Olivia Mendes;PF;Curitiba;PR;2025-01-08
+20;Lucas Costa;PF;Rio de Janeiro;RJ;2024-08-02
+21;Construcoes Teixeira Ltda;PJ;Goiania;GO;2025-11-30
+22;Carla Cardoso;PF;Goiania;GO;2025-10-12
+23;Rafael Teixeira;PF;Rio de Janeiro;RJ;2024-09-07
+24;Engenharia Martins Ltda;PJ;Rio de Janeiro;RJ;2024-10-03
+25;Wagner Rocha;PF;Goiania;GO;2024-08-12
+26;Karina Ribeiro;PF;Goiania;GO;2024-08-22
+27;Construcoes Martins Ltda;PJ;Sao Paulo;SP;2024-10-01
+28;Gabriela Cardoso;PF;Campinas;SP;2024-11-18
+29;Ursula Barbosa;PF;Belo Horizonte;MG;2025-02-09
+30;Engenharia Souza Ltda;PJ;Goiania;GO;2024-09-28
+31;Henrique Teixeira;PF;Rio de Janeiro;RJ;2025-07-28
+32;Isabela Teixeira;PF;Fortaleza;CE;2025-08-21
+33;Acabamentos Martins Ltda;PJ;Salvador;BA;2025-01-05
+34;Eduarda Rocha;PF;Belo Horizonte;MG;2025-05-20
+35;Yuri Ribeiro;PF;Campinas;SP;2024-04-22
+36;Construtora Souza Ltda;PJ;Rio de Janeiro;RJ;2025-11-27
+37;Thiago Lima;PF;Salvador;BA;2025-01-29
+38;Thiago Barbosa;PF;Salvador;BA;2025-06-25
+39;Acabamentos Ribeiro Ltda;PJ;Curitiba;PR;2025-11-27
+40;Diego Mendes;PF;Brasilia;DF;2025-07-03
+41;Yuri Mendes;PF;Curitiba;PR;2024-12-14
+42;Construcoes Martins Ltda;PJ;Campinas;SP;2024-06-10
+43;Ana Teixeira;PF;Recife;PE;2024-09-26
+44;Yuri Souza;PF;Fortaleza;CE;2025-06-03
+45;Construtora Ferreira Ltda;PJ;Campinas;SP;2025-10-16
+46;Thiago Almeida;PF;Fortaleza;CE;2024-06-05
+47;Yuri Souza;PF;Porto Alegre;RS;2025-07-06
+48;Pinturas Cardoso Ltda;PJ;Fortaleza;CE;2024-11-27
+49;Ana Lima;PF;Recife;PE;2025-01-06
+50;Henrique Ribeiro;PF;Curitiba;PR;2024-09-03
+51;Pinturas Lima Ltda;PJ;Manaus;AM;2025-05-12
+52;Yuri Rocha;PF;Campinas;SP;2024-05-08
+53;Vitor Barbosa;PF;Rio de Janeiro;RJ;2025-07-16
+54;Construcoes Rocha Ltda;PJ;Rio de Janeiro;RJ;2025-09-13
+55;Gabriela Rocha;PF;Salvador;BA;2024-07-24
+56;Joao Martins;PF;Brasilia;DF;2025-11-18
+57;Construcoes Barbosa Ltda;PJ;Goiania;GO;2025-06-13
+58;Diego Almeida;PF;Recife;PE;2024-08-18
+59;Karina Ribeiro;PF;Campinas;SP;2025-08-25
+60;Reformas Cardoso Ltda;PJ;Fortaleza;CE;2024-08-13
+61;Carla Teixeira;PF;Sao Paulo;SP;2025-10-08
+62;Henrique Lima;PF;Sao Paulo;SP;2024-02-02
+63;Pinturas Rocha Ltda;PJ;Porto Alegre;RS;2024-08-31
+64;Vitor Barbosa;PF;Curitiba;PR;2024-08-07
+65;Eduarda Teixeira;PF;Fortaleza;CE;2025-08-07
+66;Engenharia Almeida Ltda;PJ;Manaus;AM;2025-04-29
+67;Gabriela Lima;PF;Salvador;BA;2024-04-09
+68;Nelson Costa;PF;Goiania;GO;2025-03-09
+69;Engenharia Teixeira Ltda;PJ;Salvador;BA;2024-02-25
+70;Ursula Mendes;PF;Goiania;GO;2024-04-10
+71;Mariana Teixeira;PF;Sao Paulo;SP;2024-12-13
+72;Reformas Almeida Ltda;PJ;Campinas;SP;2024-07-13
+73;Olivia Souza;PF;Fortaleza;CE;2025-03-08
+74;Isabela Barbosa;PF;Rio de Janeiro;RJ;2024-09-12
+75;Engenharia Rocha Ltda;PJ;Campinas;SP;2024-04-10
+76;Ursula Rocha;PF;Sao Paulo;SP;2024-01-16
+77;Yuri Almeida;PF;Campinas;SP;2024-06-19
+78;Engenharia Barbosa Ltda;PJ;Salvador;BA;2024-08-06
+79;Bruno Souza;PF;Salvador;BA;2025-01-23
+80;Mariana Ferreira;PF;Sao Paulo;SP;2025-04-10
+81;Engenharia Teixeira Ltda;PJ;Curitiba;PR;2025-07-23
+82;Wagner Barbosa;PF;Goiania;GO;2024-06-07
+83;Joao Almeida;PF;Belo Horizonte;MG;2024-02-29
+84;Construtora Rocha Ltda;PJ;Manaus;AM;2024-03-03
+85;Karina Ribeiro;PF;Brasilia;DF;2024-02-21
+86;Paulo Rocha;PF;Manaus;AM;2025-06-27
+87;Pinturas Rocha Ltda;PJ;Rio de Janeiro;RJ;2024-03-23
+88;Carla Cardoso;PF;Rio de Janeiro;RJ;2024-03-10
+89;Henrique Martins;PF;Goiania;GO;2024-05-02
+90;Reformas Cardoso Ltda;PJ;Manaus;AM;2025-08-31
+91;Thiago Lima;PF;Sao Paulo;SP;2025-03-05
+92;Sofia Cardoso;PF;Goiania;GO;2025-06-19
+93;Construcoes Almeida Ltda;PJ;Porto Alegre;RS;2025-11-16
+94;Karina Almeida;PF;Brasilia;DF;2024-09-28
+95;Eduarda Mendes;PF;Salvador;BA;2025-10-22
+96;Engenharia Costa Ltda;PJ;Curitiba;PR;2024-03-15
+97;Olivia Cardoso;PF;Sao Paulo;SP;2025-07-30
+98;Carla Rocha;PF;Campinas;SP;2024-08-06
+99;Construcoes Souza Ltda;PJ;Fortaleza;CE;2024-12-23
+100;Henrique Costa;PF;Campinas;SP;2024-10-18
+101;Olivia Rocha;PF;Rio de Janeiro;RJ;2024-11-05
+102;Construtora Rocha Ltda;PJ;Manaus;AM;2024-01-09
+103;Rafael Ferreira;PF;Goiania;GO;2025-11-10
+104;Eduarda Ferreira;PF;Campinas;SP;2024-04-28
+105;Construtora Rocha Ltda;PJ;Campinas;SP;2024-06-08
+106;Joao Cardoso;PF;Curitiba;PR;2024-08-03
+107;Karina Almeida;PF;Brasilia;DF;2025-10-11
+108;Acabamentos Barbosa Ltda;PJ;Curitiba;PR;2024-09-14
+109;Carla Mendes;PF;Sao Paulo;SP;2025-03-09
+110;Bruno Ribeiro;PF;Curitiba;PR;2024-12-07
+111;Construtora Ferreira Ltda;PJ;Rio de Janeiro;RJ;2024-06-14
+112;Olivia Rocha;PF;Brasilia;DF;2025-03-13
+113;Ana Lima;PF;Fortaleza;CE;2024-03-18
+114;Reformas Rocha Ltda;PJ;Brasilia;DF;2024-02-06
+115;Sofia Rocha;PF;Porto Alegre;RS;2024-05-31
+116;Eduarda Ribeiro;PF;Salvador;BA;2024-11-11
+117;Pinturas Costa Ltda;PJ;Porto Alegre;RS;2024-08-03
+118;Henrique Mendes;PF;Goiania;GO;2024-04-15
+119;Yuri Rocha;PF;Porto Alegre;RS;2025-02-20
+120;Construtora Souza Ltda;PJ;Manaus;AM;2024-08-30
+121;Zelia Souza;PF;Rio de Janeiro;RJ;2025-02-26
+122;Felipe Teixeira;PF;Sao Paulo;SP;2024-12-06
+123;Construtora Teixeira Ltda;PJ;Salvador;BA;2024-09-11
+124;Felipe Teixeira;PF;Curitiba;PR;2024-04-20
+125;Bruno Barbosa;PF;Salvador;BA;2024-08-15
+126;Engenharia Costa Ltda;PJ;Belo Horizonte;MG;2024-11-08
+127;Henrique Ribeiro;PF;Belo Horizonte;MG;2025-11-06
+128;Mariana Costa;PF;Belo Horizonte;MG;2024-10-12
+129;Construcoes Costa Ltda;PJ;Campinas;SP;2025-10-18
+130;Mariana Mendes;PF;Fortaleza;CE;2025-07-03
+131;Ana Lima;PF;Porto Alegre;RS;2024-09-24
+132;Acabamentos Ferreira Ltda;PJ;Rio de Janeiro;RJ;2024-02-09
+133;Thiago Martins;PF;Campinas;SP;2024-12-19
+134;Zelia Costa;PF;Brasilia;DF;2025-03-22
+135;Acabamentos Lima Ltda;PJ;Manaus;AM;2025-01-29
+136;Gabriela Ferreira;PF;Manaus;AM;2024-02-15
+137;Nelson Ribeiro;PF;Brasilia;DF;2025-06-16
+138;Construtora Teixeira Ltda;PJ;Fortaleza;CE;2025-11-17
+139;Lucas Martins;PF;Belo Horizonte;MG;2024-03-12
+140;Karina Cardoso;PF;Goiania;GO;2024-11-17
+141;Pinturas Teixeira Ltda;PJ;Goiania;GO;2024-11-03
+142;Joao Mendes;PF;Fortaleza;CE;2025-02-22
+143;Mariana Teixeira;PF;Porto Alegre;RS;2024-10-29
+144;Reformas Almeida Ltda;PJ;Fortaleza;CE;2025-03-06
+145;Mariana Mendes;PF;Goiania;GO;2024-06-27
+146;Sofia Ferreira;PF;Manaus;AM;2025-02-19
+147;Pinturas Ferreira Ltda;PJ;Fortaleza;CE;2024-10-20
+148;Nelson Cardoso;PF;Belo Horizonte;MG;2025-09-13
+149;Karina Barbosa;PF;Goiania;GO;2025-03-28
+150;Construtora Almeida Ltda;PJ;Recife;PE;2025-06-07
+151;Zelia Teixeira;PF;Recife;PE;2024-06-22
+152;Carla Ferreira;PF;Goiania;GO;2025-06-11
+153;Construtora Cardoso Ltda;PJ;Goiania;GO;2024-12-09
+154;Yuri Almeida;PF;Campinas;SP;2025-11-19
+155;Henrique Almeida;PF;Curitiba;PR;2024-05-30
+156;Pinturas Almeida Ltda;PJ;Sao Paulo;SP;2025-05-01
+157;Yuri Lima;PF;Manaus;AM;2025-04-11
+158;Ursula Cardoso;PF;Salvador;BA;2024-07-18
+159;Construtora Martins Ltda;PJ;Brasilia;DF;2025-05-21
+160;Henrique Souza;PF;Salvador;BA;2025-11-02
+161;Ana Lima;PF;Brasilia;DF;2025-03-11
+162;Reformas Teixeira Ltda;PJ;Belo Horizonte;MG;2025-06-14
+163;Bruno Rocha;PF;Recife;PE;2024-09-12
+164;Olivia Souza;PF;Campinas;SP;2025-04-20
+165;Acabamentos Rocha Ltda;PJ;Goiania;GO;2025-09-01
+166;Yuri Barbosa;PF;Porto Alegre;RS;2025-09-19
+167;Queila Martins;PF;Brasilia;DF;2025-07-15
+168;Reformas Teixeira Ltda;PJ;Recife;PE;2025-05-01
+169;Isabela Almeida;PF;Recife;PE;2025-10-14
+170;Yuri Rocha;PF;Curitiba;PR;2025-05-11
+171;Reformas Ferreira Ltda;PJ;Goiania;GO;2025-03-26
+172;Wagner Ferreira;PF;Campinas;SP;2024-08-28
+173;Karina Costa;PF;Curitiba;PR;2025-07-07
+174;Reformas Souza Ltda;PJ;Campinas;SP;2024-08-24
+175;Wagner Souza;PF;Salvador;BA;2024-08-07
+176;Nelson Martins;PF;Campinas;SP;2024-12-04
+177;Engenharia Martins Ltda;PJ;Fortaleza;CE;2024-03-04
+178;Nelson Martins;PF;Belo Horizonte;MG;2025-08-21
+179;Ana Cardoso;PF;Brasilia;DF;2025-01-24
+180;Pinturas Costa Ltda;PJ;Recife;PE;2024-11-01
+181;Nelson Rocha;PF;Salvador;BA;2025-07-13
+182;Henrique Barbosa;PF;Manaus;AM;2024-08-12
+183;Engenharia Barbosa Ltda;PJ;Curitiba;PR;2024-01-30
+184;Karina Mendes;PF;Salvador;BA;2025-11-26
+185;Xenia Souza;PF;Salvador;BA;2025-04-23
+186;Acabamentos Rocha Ltda;PJ;Rio de Janeiro;RJ;2024-01-28
+187;Sofia Cardoso;PF;Salvador;BA;2025-11-09
+188;Carla Mendes;PF;Sao Paulo;SP;2025-03-14
+189;Engenharia Souza Ltda;PJ;Rio de Janeiro;RJ;2024-02-21
+190;Mariana Costa;PF;Curitiba;PR;2024-08-04
+191;Karina Costa;PF;Recife;PE;2025-01-23
+192;Engenharia Ferreira Ltda;PJ;Curitiba;PR;2024-03-24
+193;Ana Teixeira;PF;Recife;PE;2025-07-06
+194;Lucas Almeida;PF;Sao Paulo;SP;2025-10-27
+195;Construtora Ribeiro Ltda;PJ;Campinas;SP;2024-02-01
+196;Gabriela Ribeiro;PF;Belo Horizonte;MG;2025-09-28
+197;Henrique Souza;PF;Rio de Janeiro;RJ;2025-04-29
+198;Pinturas Cardoso Ltda;PJ;Goiania;GO;2024-08-11
+199;Wagner Ferreira;PF;Recife;PE;2025-01-12
+200;Thiago Cardoso;PF;Rio de Janeiro;RJ;2024-04-27
+201;Construcoes Lima Ltda;PJ;Rio de Janeiro;RJ;2025-08-15
+202;Joao Cardoso;PF;Sao Paulo;SP;2025-11-24
+203;Mariana Teixeira;PF;Salvador;BA;2024-07-22
+204;Acabamentos Teixeira Ltda;PJ;Campinas;SP;2025-10-04
+205;Diego Teixeira;PF;Belo Horizonte;MG;2024-11-04
+206;Thiago Lima;PF;Goiania;GO;2025-08-02
+207;Construcoes Rocha Ltda;PJ;Sao Paulo;SP;2025-03-14
+208;Lucas Lima;PF;Goiania;GO;2025-06-02
+209;Karina Ribeiro;PF;Goiania;GO;2025-03-06
+210;Pinturas Martins Ltda;PJ;Recife;PE;2025-01-05
+211;Olivia Teixeira;PF;Goiania;GO;2024-06-05
+212;Felipe Teixeira;PF;Salvador;BA;2025-06-18
+213;Construcoes Cardoso Ltda;PJ;Goiania;GO;2025-07-05
+214;Olivia Martins;PF;Recife;PE;2025-08-29
+215;Karina Almeida;PF;Curitiba;PR;2024-03-29
+216;Engenharia Almeida Ltda;PJ;Curitiba;PR;2025-04-20
+217;Thiago Mendes;PF;Manaus;AM;2025-01-23
+218;Ana Barbosa;PF;Porto Alegre;RS;2024-11-28
+219;Engenharia Almeida Ltda;PJ;Rio de Janeiro;RJ;2024-12-29
+220;Karina Ferreira;PF;Curitiba;PR;2025-09-02
+221;Isabela Rocha;PF;Brasilia;DF;2024-01-11
+222;Reformas Lima Ltda;PJ;Fortaleza;CE;2024-09-04
+223;Nelson Barbosa;PF;Brasilia;DF;2025-07-22
+224;Wagner Barbosa;PF;Belo Horizonte;MG;2025-10-23
+225;Engenharia Barbosa Ltda;PJ;Brasilia;DF;2024-01-18
+226;Joao Almeida;PF;Campinas;SP;2025-02-18
+227;Henrique Ferreira;PF;Brasilia;DF;2025-11-10
+228;Construcoes Barbosa Ltda;PJ;Manaus;AM;2025-07-20
+229;Lucas Martins;PF;Fortaleza;CE;2025-07-17
+230;Lucas Teixeira;PF;Porto Alegre;RS;2025-04-09
+231;Construcoes Ferreira Ltda;PJ;Curitiba;PR;2024-08-24
+232;Xenia Almeida;PF;Campinas;SP;2024-11-19
+233;Xenia Rocha;PF;Campinas;SP;2024-07-08
+234;Reformas Teixeira Ltda;PJ;Belo Horizonte;MG;2025-05-10
+235;Xenia Cardoso;PF;Curitiba;PR;2025-06-21
+236;Joao Lima;PF;Manaus;AM;2024-07-17
+237;Reformas Costa Ltda;PJ;Curitiba;PR;2024-07-02
+238;Ana Teixeira;PF;Curitiba;PR;2025-06-30
+239;Isabela Ribeiro;PF;Rio de Janeiro;RJ;2024-02-25
+240;Construcoes Teixeira Ltda;PJ;Fortaleza;CE;2024-05-09
+241;Yuri Barbosa;PF;Goiania;GO;2024-04-15
+242;Sofia Ferreira;PF;Sao Paulo;SP;2025-04-25
+243;Engenharia Costa Ltda;PJ;Recife;PE;2024-07-07
+244;Isabela Barbosa;PF;Sao Paulo;SP;2024-04-26
+245;Mariana Barbosa;PF;Campinas;SP;2024-03-16
+246;Construtora Mendes Ltda;PJ;Manaus;AM;2024-02-24
+247;Eduarda Cardoso;PF;Rio de Janeiro;RJ;2024-11-07
+248;Henrique Lima;PF;Campinas;SP;2025-07-25
+249;Acabamentos Cardoso Ltda;PJ;Salvador;BA;2025-09-25
+250;Yuri Rocha;PF;Belo Horizonte;MG;2025-01-24
+251;Olivia Ferreira;PF;Recife;PE;2025-08-25
+252;Construcoes Cardoso Ltda;PJ;Salvador;BA;2025-09-27
+253;Thiago Teixeira;PF;Sao Paulo;SP;2024-04-11
+254;Ursula Almeida;PF;Belo Horizonte;MG;2024-09-27
+255;Pinturas Souza Ltda;PJ;Goiania;GO;2024-09-02
+256;Rafael Lima;PF;Rio de Janeiro;RJ;2024-06-09
+257;Nelson Barbosa;PF;Sao Paulo;SP;2025-08-31
+258;Construcoes Ribeiro Ltda;PJ;Recife;PE;2024-08-25
+259;Wagner Ferreira;PF;Curitiba;PR;2025-04-09
+260;Vitor Almeida;PF;Campinas;SP;2024-09-27
+261;Acabamentos Mendes Ltda;PJ;Goiania;GO;2024-07-21
+262;Diego Rocha;PF;Salvador;BA;2024-08-18
+263;Eduarda Ferreira;PF;Goiania;GO;2024-05-25
+264;Pinturas Souza Ltda;PJ;Campinas;SP;2024-11-10
+265;Xenia Cardoso;PF;Manaus;AM;2024-10-22
+266;Diego Barbosa;PF;Recife;PE;2024-11-07
+267;Engenharia Ferreira Ltda;PJ;Brasilia;DF;2025-05-27
+268;Paulo Barbosa;PF;Fortaleza;CE;2024-03-23
+269;Bruno Martins;PF;Manaus;AM;2024-11-26
+270;Construcoes Ribeiro Ltda;PJ;Manaus;AM;2024-04-03
+271;Vitor Cardoso;PF;Belo Horizonte;MG;2025-08-24
+272;Yuri Mendes;PF;Sao Paulo;SP;2024-10-02
+273;Pinturas Souza Ltda;PJ;Manaus;AM;2025-04-26
+274;Ursula Barbosa;PF;Fortaleza;CE;2024-10-11
+275;Sofia Martins;PF;Rio de Janeiro;RJ;2025-10-12
+276;Pinturas Barbosa Ltda;PJ;Recife;PE;2024-12-22
+277;Karina Costa;PF;Salvador;BA;2025-11-17
+278;Felipe Costa;PF;Campinas;SP;2025-02-25
+279;Engenharia Ferreira Ltda;PJ;Brasilia;DF;2025-11-09
+280;Yuri Rocha;PF;Salvador;BA;2024-02-07
+281;Carla Costa;PF;Recife;PE;2024-09-15
+282;Pinturas Martins Ltda;PJ;Porto Alegre;RS;2025-06-10
+283;Vitor Rocha;PF;Sao Paulo;SP;2025-04-18
+284;Bruno Almeida;PF;Salvador;BA;2025-06-14
+285;Acabamentos Barbosa Ltda;PJ;Porto Alegre;RS;2025-10-02
+286;Yuri Ribeiro;PF;Recife;PE;2024-07-27
+287;Rafael Souza;PF;Curitiba;PR;2024-10-21
+288;Construtora Barbosa Ltda;PJ;Recife;PE;2024-05-04
+289;Ursula Cardoso;PF;Sao Paulo;SP;2024-09-02
+290;Felipe Ferreira;PF;Brasilia;DF;2025-07-18
+291;Acabamentos Martins Ltda;PJ;Sao Paulo;SP;2024-04-05
+292;Diego Barbosa;PF;Belo Horizonte;MG;2024-04-30
+293;Eduarda Barbosa;PF;Goiania;GO;2024-10-25
+294;Construtora Ferreira Ltda;PJ;Fortaleza;CE;2025-03-01
+295;Paulo Almeida;PF;Recife;PE;2025-04-12
+296;Eduarda Martins;PF;Fortaleza;CE;2024-07-14
+297;Acabamentos Teixeira Ltda;PJ;Manaus;AM;2024-05-19
+298;Isabela Martins;PF;Campinas;SP;2024-12-14
+299;Isabela Ribeiro;PF;Fortaleza;CE;2024-10-16
+300;Construcoes Cardoso Ltda;PJ;Brasilia;DF;2025-08-16

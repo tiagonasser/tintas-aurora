@@ -1,0 +1,13 @@
+﻿loja_id;nome;cidade;uf;regiao;data_abertura
+1;Tintas Aurora Sao Paulo;Sao Paulo;SP;Sudeste;2019-03-12
+2;Tintas Aurora Campinas;Campinas;SP;Sudeste;2020-08-04
+3;Tintas Aurora Rio;Rio de Janeiro;RJ;Sudeste;2019-11-21
+4;Tintas Aurora Belo Horizonte;Belo Horizonte;MG;Sudeste;2021-02-15
+5;Tintas Aurora Curitiba;Curitiba;PR;Sul;2020-05-09
+6;Tintas Aurora Porto Alegre;Porto Alegre;RS;Sul;2021-09-27
+7;Tintas Aurora Salvador;Salvador;BA;Nordeste;2020-01-30
+8;Tintas Aurora Recife;Recife;PE;Nordeste;2021-06-18
+9;Tintas Aurora Fortaleza;Fortaleza;CE;Nordeste;2022-03-07
+10;Tintas Aurora Manaus;Manaus;AM;Norte;2022-10-11
+11;Tintas Aurora Goiania;Goiania;GO;Centro-Oeste;2021-04-22
+12;Tintas Aurora Brasilia;Brasilia;DF;Centro-Oeste;2020-12-03

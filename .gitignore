@@ -1,0 +1,6 @@
+rascunhos/
+sql/bloco1_sql_basico/
+__pycache__/
+*.pyc
+sql/checagem.sql
+sql/conta.sql

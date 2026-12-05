@@ -1,0 +1,51 @@
+﻿produto_id;nome;tipo;linha;cor;tamanho_l;preco_lista;custo_unitario
+1;Tinta Acrilica Branco Neve 0,9L;Tinta Acrilica;Economica;Branco Neve;0.9;46.14;27.68
+2;Tinta Acrilica Branco Neve 3,6L;Tinta Acrilica;Standard;Branco Neve;3.6;148.77;89.26
+3;Tinta Acrilica Branco Neve 5L;Tinta Acrilica;Premium;Branco Neve;5.0;194.96;116.98
+4;Tinta Acrilica Branco Neve 18L;Tinta Acrilica;Premium;Branco Neve;18.0;662.01;397.21
+5;Tinta Acrilica Branco Neve 20L;Tinta Acrilica;Premium;Branco Neve;20.0;713.33;428.0
+6;Tinta Acrilica Gelo 0,9L;Tinta Acrilica;Economica;Gelo;0.9;46.14;27.68
+7;Tinta Acrilica Gelo 3,6L;Tinta Acrilica;Standard;Gelo;3.6;148.77;89.26
+8;Tinta Acrilica Gelo 5L;Tinta Acrilica;Premium;Gelo;5.0;194.96;116.98
+9;Tinta Acrilica Gelo 18L;Tinta Acrilica;Premium;Gelo;18.0;662.01;397.21
+10;Tinta Acrilica Gelo 20L;Tinta Acrilica;Premium;Gelo;20.0;713.33;428.0
+11;Tinta Acrilica Areia 0,9L;Tinta Acrilica;Economica;Areia;0.9;46.14;27.68
+12;Tinta Acrilica Areia 3,6L;Tinta Acrilica;Standard;Areia;3.6;148.77;89.26
+13;Tinta Acrilica Areia 5L;Tinta Acrilica;Premium;Areia;5.0;194.96;116.98
+14;Tinta Acrilica Areia 18L;Tinta Acrilica;Premium;Areia;18.0;662.01;397.21
+15;Tinta Acrilica Areia 20L;Tinta Acrilica;Premium;Areia;20.0;713.33;428.0
+16;Tinta Acrilica Terracota 0,9L;Tinta Acrilica;Economica;Terracota;0.9;46.14;27.68
+17;Tinta Acrilica Terracota 3,6L;Tinta Acrilica;Standard;Terracota;3.6;148.77;89.26
+18;Tinta Acrilica Terracota 5L;Tinta Acrilica;Premium;Terracota;5.0;194.96;116.98
+19;Tinta Acrilica Terracota 18L;Tinta Acrilica;Premium;Terracota;18.0;662.01;397.21
+20;Tinta Acrilica Terracota 20L;Tinta Acrilica;Premium;Terracota;20.0;713.33;428.0
+21;Tinta Acrilica Vermelho Fogo 0,9L;Tinta Acrilica;Economica;Vermelho Fogo;0.9;46.14;27.68
+22;Tinta Acrilica Vermelho Fogo 3,6L;Tinta Acrilica;Standard;Vermelho Fogo;3.6;148.77;89.26
+23;Tinta Acrilica Vermelho Fogo 5L;Tinta Acrilica;Premium;Vermelho Fogo;5.0;194.96;116.98
+24;Tinta Acrilica Vermelho Fogo 18L;Tinta Acrilica;Premium;Vermelho Fogo;18.0;662.01;397.21
+25;Tinta Acrilica Vermelho Fogo 20L;Tinta Acrilica;Premium;Vermelho Fogo;20.0;713.33;428.0
+26;Tinta Acrilica Azul Oceano 0,9L;Tinta Acrilica;Economica;Azul Oceano;0.9;46.14;27.68
+27;Tinta Acrilica Azul Oceano 3,6L;Tinta Acrilica;Standard;Azul Oceano;3.6;148.77;89.26
+28;Tinta Acrilica Azul Oceano 5L;Tinta Acrilica;Premium;Azul Oceano;5.0;194.96;116.98
+29;Tinta Acrilica Azul Oceano 18L;Tinta Acrilica;Premium;Azul Oceano;18.0;662.01;397.21
+30;Tinta Acrilica Azul Oceano 20L;Tinta Acrilica;Premium;Azul Oceano;20.0;713.33;428.0
+31;Tinta Acrilica Verde Musgo 0,9L;Tinta Acrilica;Economica;Verde Musgo;0.9;46.14;27.68
+32;Tinta Acrilica Verde Musgo 3,6L;Tinta Acrilica;Standard;Verde Musgo;3.6;148.77;89.26
+33;Tinta Acrilica Verde Musgo 5L;Tinta Acrilica;Premium;Verde Musgo;5.0;194.96;116.98
+34;Tinta Acrilica Verde Musgo 18L;Tinta Acrilica;Premium;Verde Musgo;18.0;662.01;397.21
+35;Tinta Acrilica Verde Musgo 20L;Tinta Acrilica;Premium;Verde Musgo;20.0;713.33;428.0
+36;Tinta Acrilica Grafite 0,9L;Tinta Acrilica;Economica;Grafite;0.9;46.14;27.68
+37;Tinta Acrilica Grafite 3,6L;Tinta Acrilica;Standard;Grafite;3.6;148.77;89.26
+38;Tinta Acrilica Grafite 5L;Tinta Acrilica;Premium;Grafite;5.0;194.96;116.98
+39;Tinta Acrilica Grafite 18L;Tinta Acrilica;Premium;Grafite;18.0;662.01;397.21
+40;Tinta Acrilica Grafite 20L;Tinta Acrilica;Premium;Grafite;20.0;713.33;428.0
+41;Rolo Antigota 23cm;Acessorio;Economica;Nao se aplica;0.0;25.61;14.09
+42;Bandeja para Rolo;Acessorio;Economica;Nao se aplica;0.0;12.78;7.03
+43;Fita Crepe 50mm;Acessorio;Economica;Nao se aplica;0.0;9.7;5.33
+44;Lixa Massa 220;Acessorio;Economica;Nao se aplica;0.0;2.51;1.38
+45;Massa Corrida 1kg;Acessorio;Economica;Nao se aplica;0.0;20.48;11.26
+46;Selador Acrilico 3,6L;Acessorio;Economica;Nao se aplica;0.0;82.06;45.13
+47;Aguarras 900ml;Acessorio;Economica;Nao se aplica;0.0;14.32;7.88
+48;"Pincel Cerda 2""";Acessorio;Economica;Nao se aplica;0.0;16.88;9.28
+49;Espatula 10cm;Acessorio;Economica;Nao se aplica;0.0;10.21;5.62
+50;Lona Protetora 3x3m;Acessorio;Economica;Nao se aplica;0.0;46.14;25.38
