@@ -1,6 +1,7 @@
 *.sql linguist-detectable=true
 *.sql linguist-language=SQL
-rodar_sql.py linguist-vendored
-carregar_dados.py linguist-vendored
-carregar_extrato.py linguist-vendored
-gerar_extrato_sujo.py linguist-vendored
+
+rodar_sql.py linguist-detectable=false
+carregar_dados.py linguist-detectable=false
+carregar_extrato.py linguist-detectable=false
+gerar_extrato_sujo.py linguist-detectable=false
