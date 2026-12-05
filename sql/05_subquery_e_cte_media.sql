@@ -1,3 +1,11 @@
+-- ============================================================
+-- Arquivo: 05_subquery_e_cte_media.sql
+-- Objetivo: comparar lojas e produtos contra a media do proprio grupo
+-- Tabelas: vendas, lojas, produtos
+-- Resultado esperado: 6 lojas acima da media de 232414.06, 12 linhas com
+--   situacao e 50 produtos classificados
+-- ============================================================
+
 WITH totais AS (
     SELECT l.nome, COUNT(*) AS itens, ROUND(SUM(v.receita), 2) AS receita
     FROM vendas v
