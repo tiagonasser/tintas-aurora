@@ -3,7 +3,7 @@
 -- Objetivo: diagnosticar a sujeira do extrato do PDV e criar a tabela limpa
 -- Tabelas: extrato_pdv, vendas
 -- Resultado esperado: 4698 linhas contra 4578, 120 duplicatas,
---   92 receitas em texto, 306 clientes vazios, extrato_limpo com 4578 linhas
+--   92 receitas em texto, 306 registros sem cliente no extrato bruto (297 vendas válidas após remoção das duplicatas), extrato_limpo com 4578 linhas
 -- ============================================================
 
 DROP TABLE IF EXISTS extrato_limpo;
