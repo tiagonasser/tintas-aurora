@@ -1,10 +1,9 @@
--- ============================================================================
--- PROJETO: Tintas Aurora | Bloco 2 - SQL Analítico (Varejo)
--- SCRIPT:  07_retencao_bc.sql
--- OBJETIVO: Analisar a retenção e a recorrência de clientes na base (BC)
--- BASES:   vendas, clientes, calendario
--- CONCEITOS: JOIN, GROUP BY, CTEs, CASE WHEN, agregações e métricas de retenção
--- ============================================================================
+-- ============================================================
+-- Arquivo: 07_curva_abc_e_retencao.sql
+-- Objetivo: classificar produtos e clientes por Curva ABC, auditar receita fora do ranking, acompanhar metas por loja e medir ciclo de recompra e recência
+-- Tabelas: vendas, produtos, clientes, lojas, calendario, metas
+-- Resultado esperado: Curva ABC de produtos e clientes | % de receita fora do ranking | metas vs. realizado | ciclo médio de recompra | faixas de recência
+-- ============================================================
 
 -- A diretoria quer saber quais dos 50 produtos sustentam a maior parte do faturamento da Tintas Aurora para priorizar estoque e ação comercial.
 
@@ -99,16 +98,20 @@ SELECT
 FROM calculo_pct
 ORDER BY faturamento_total DESC, cliente_id ASC;
 
+-- Auditoria: verificar quanto da receita ficou fora do ranking de clientes (sem cliente_id ou sem tipo_pessoa).
 SELECT
-    ROUND(SUM(CASE WHEN cliente_id IS NULL THEN receita ELSE 0 END), 2) AS receita_sem_cliente,
-    ROUND(SUM(receita), 2) AS receita_geral,
+    ROUND(SUM(CASE WHEN v.cliente_id IS NULL THEN v.receita ELSE 0 END), 2) AS receita_sem_cliente,
+    ROUND(SUM(CASE WHEN v.cliente_id IS NOT NULL AND c.tipo_pessoa IS NULL THEN v.receita ELSE 0 END), 2) AS receita_sem_tipo_pessoa,
+    ROUND(SUM(v.receita), 2) AS receita_geral,
     ROUND(
-        SUM(CASE WHEN cliente_id IS NULL THEN receita ELSE 0 END) * 100.0
-        / SUM(receita),
+        SUM(CASE WHEN v.cliente_id IS NULL OR c.tipo_pessoa IS NULL THEN v.receita ELSE 0 END) * 100.0
+        / NULLIF(SUM(v.receita), 0),
         2
     ) AS pct_fora_do_ranking
-FROM vendas;
+FROM vendas v
+LEFT JOIN clientes c ON v.cliente_id = c.cliente_id;
 
+-- Objetivo de negócio: acompanhar faturamento realizado vs. meta mensal e acumulada por loja.
 WITH faturamento_lojas AS (
     SELECT
         v.loja_id,
@@ -159,7 +162,7 @@ LEFT JOIN faturamento_lojas f
     AND m.mes = f.mes
 ORDER BY m.ano ASC, m.mes ASC, m.loja_id ASC;
 
--- Objetivo de negócio: descobrir de quantos em quantos dias cada cliente recorrente volta a comprar (ciclo de recompra).
+-- Objetivo de negócio: descobrir de quantos em quantos dias cada cliente recorrente volta a comprar (ciclo de recompra por dias distintos com compra).
 WITH vendas_repetidas AS (
     SELECT DISTINCT
         v.cliente_id,
@@ -168,27 +171,32 @@ WITH vendas_repetidas AS (
     JOIN calendario cal ON v.data_id = cal.data_id
     WHERE v.cliente_id IS NOT NULL
 ),
-intervalos AS (
+com_proxima_compra AS (
     SELECT
         cliente_id,
         data_compra,
         LEAD(data_compra) OVER (
             PARTITION BY cliente_id
             ORDER BY data_compra
-        ) AS proxima_compra,
-        CAST(
-            julianday(LEAD(data_compra) OVER (
-                PARTITION BY cliente_id
-                ORDER BY data_compra
-            )) - julianday(data_compra) AS INTEGER
-        ) AS intervalo_dias
+        ) AS proxima_compra
     FROM vendas_repetidas
+),
+intervalos AS (
+    SELECT
+        cliente_id,
+        data_compra,
+        proxima_compra,
+        CAST(
+            ROUND(julianday(proxima_compra) - julianday(data_compra))
+            AS INTEGER
+        ) AS intervalo_dias
+    FROM com_proxima_compra
 )
 SELECT
     c.cliente_id,
     c.nome,
     c.tipo_pessoa,
-    COUNT(*) AS total_compras,
+    COUNT(*) AS dias_com_compra,
     COUNT(i.intervalo_dias) AS total_intervalos,
     ROUND(AVG(i.intervalo_dias), 1) AS media_intervalo_dias,
     MIN(i.intervalo_dias) AS menor_intervalo_dias,
@@ -199,7 +207,7 @@ GROUP BY c.cliente_id, c.nome, c.tipo_pessoa
 HAVING COUNT(i.intervalo_dias) >= 1
 ORDER BY media_intervalo_dias;
 
--- Objetivo de negócio: classificar os 300 clientes cadastrados pelo tempo sem comprar
+-- Objetivo de negócio: classificar todos os clientes cadastrados pelo tempo sem comprar (faixas de recência).
 WITH data_ref AS (
     SELECT MAX(cal.data) AS dt_ref
     FROM vendas v
@@ -212,31 +220,39 @@ resumo_cliente AS (
         c.tipo_pessoa,
         MAX(cal.data) AS ultima_compra,
         COUNT(DISTINCT v.venda_id) AS qtd_compras,
-        ROUND(COALESCE(SUM(v.receita), 0), 2) AS receita_total
+        COALESCE(SUM(v.receita), 0) AS receita_total
     FROM clientes c
     LEFT JOIN vendas v ON c.cliente_id = v.cliente_id
     LEFT JOIN calendario cal ON v.data_id = cal.data_id
     GROUP BY c.cliente_id, c.nome, c.tipo_pessoa
 ),
-classificados AS (
+com_dias AS (
     SELECT
         u.*,
         r.dt_ref,
-        CAST(julianday(r.dt_ref) - julianday(u.ultima_compra) AS INTEGER) AS dias_sem_comprar,
-        CASE
-            WHEN u.ultima_compra IS NULL THEN 'Nunca comprou'
-            WHEN CAST(julianday(r.dt_ref) - julianday(u.ultima_compra) AS INTEGER) <= 30 THEN 'Ativo (0-30 dias)'
-            WHEN CAST(julianday(r.dt_ref) - julianday(u.ultima_compra) AS INTEGER) <= 60 THEN '31-60 dias'
-            WHEN CAST(julianday(r.dt_ref) - julianday(u.ultima_compra) AS INTEGER) <= 90 THEN '61-90 dias'
-            ELSE 'Mais de 90 dias'
-        END AS status_cliente
+        CAST(
+            ROUND(julianday(r.dt_ref) - julianday(u.ultima_compra))
+            AS INTEGER
+        ) AS dias_sem_comprar
     FROM resumo_cliente u
     CROSS JOIN data_ref r
+),
+classificados AS (
+    SELECT
+        *,
+        CASE
+            WHEN ultima_compra IS NULL THEN 'Nunca comprou'
+            WHEN dias_sem_comprar <= 30 THEN 'Ativo (0-30 dias)'
+            WHEN dias_sem_comprar <= 60 THEN '31-60 dias'
+            WHEN dias_sem_comprar <= 90 THEN '61-90 dias'
+            ELSE 'Mais de 90 dias'
+        END AS status_cliente
+    FROM com_dias
 )
 SELECT
     status_cliente,
     COUNT(*) AS qtd_clientes,
-    ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS pct_clientes,
+    ROUND(100.0 * COUNT(*) / NULLIF(SUM(COUNT(*)) OVER (), 0), 1) AS pct_clientes,
     ROUND(SUM(receita_total), 2) AS receita_historica
 FROM classificados
 GROUP BY status_cliente
