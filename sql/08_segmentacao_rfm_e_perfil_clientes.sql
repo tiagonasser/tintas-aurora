@@ -1,12 +1,11 @@
--- ============================================================================
--- PROJETO: Tintas Aurora | Bloco 2 - SQL Analítico (Varejo)
--- SCRIPT:  08_performance_produtos_mix.sql
--- OBJETIVO: Analisar performance de produtos, mix de vendas e curva ABC
--- BASES:   vendas, produtos, calendario
--- CONCEITOS: CTEs, GROUP BY, funções de janela (SUM() OVER), ranking e % acumulado
--- ============================================================================
+-- ============================================================
+-- Arquivo: 08_segmentacao_rfm_e_perfil_clientes.sql
+-- Objetivo: pontuar clientes identificados em Recência, Frequência e Valor Monetário (RFM) e analisar perfil PF/PJ/Balcão e receita de inativos (>90 dias) por loja
+-- Tabelas: vendas, clientes, lojas, calendario
+-- Resultado esperado: notas e segmentos RFM por cliente | mix PF/PJ/Balcão e dependência de clientes inativos (>90 dias) por loja
+-- ============================================================
 
--- Objetivo de negócio: pontuar clientes identificados de 1 a 4 em Recência, Frequência e Valor Monetário
+-- Objetivo de negócio: pontuar clientes identificados de 1 a 4 em Recência, Frequência e Valor Monetário (segmentação RFM).
 WITH data_ref AS (
     SELECT MAX(cal.data) AS dt_ref
     FROM vendas v
@@ -17,9 +16,12 @@ base_rfm AS (
         c.cliente_id,
         c.nome,
         c.tipo_pessoa,
-        CAST(julianday(r.dt_ref) - julianday(MAX(cal.data)) AS INTEGER) AS recencia_dias,
+        CAST(
+            ROUND(julianday(r.dt_ref) - julianday(MAX(cal.data)))
+            AS INTEGER
+        ) AS recencia_dias,
         COUNT(DISTINCT v.venda_id) AS frequencia,
-        ROUND(SUM(v.receita), 2) AS valor_monetario
+        SUM(v.receita) AS valor_monetario
     FROM vendas v
     JOIN calendario cal ON v.data_id = cal.data_id
     JOIN clientes c ON v.cliente_id = c.cliente_id
@@ -30,9 +32,9 @@ base_rfm AS (
 scores AS (
     SELECT
         *,
-        NTILE(4) OVER (ORDER BY recencia_dias DESC) AS r_score,
-        NTILE(4) OVER (ORDER BY frequencia ASC) AS f_score,
-        NTILE(4) OVER (ORDER BY valor_monetario ASC) AS m_score
+        NTILE(4) OVER (ORDER BY recencia_dias DESC, cliente_id ASC) AS r_score,
+        NTILE(4) OVER (ORDER BY frequencia ASC, cliente_id ASC) AS f_score,
+        NTILE(4) OVER (ORDER BY valor_monetario ASC, cliente_id ASC) AS m_score
     FROM base_rfm
 )
 SELECT
@@ -41,7 +43,7 @@ SELECT
     tipo_pessoa,
     recencia_dias,
     frequencia,
-    valor_monetario,
+    ROUND(valor_monetario, 2) AS valor_monetario,
     r_score,
     f_score,
     m_score,
@@ -54,9 +56,10 @@ SELECT
         ELSE 'Hibernando / Baixo engajamento'
     END AS segmento_rfm
 FROM scores
-ORDER BY r_score DESC, f_score DESC, m_score DESC;
+ORDER BY r_score DESC, f_score DESC, m_score DESC, valor_monetario DESC;
 
--- Objetivo de negócio: perfil PF vs. PJ vs. Balcão por loja e dependência de receita de clientes inativos (>90 dias)
+-- Objetivo de negócio: perfil PF vs. PJ vs. Balcão por loja e dependência de receita histórica de clientes atualmente inativos (>90 dias).
+-- Nota: pct_ident_90d considera apenas receita identificada (exclui balcão); se a auditoria do script 07 apontar receita_sem_tipo_pessoa > 0, incluir essa faixa na soma.
 WITH data_ref AS (
     SELECT MAX(cal.data) AS dt_ref
     FROM vendas v
@@ -65,7 +68,10 @@ WITH data_ref AS (
 status_cliente AS (
     SELECT
         v.cliente_id,
-        CAST(julianday(r.dt_ref) - julianday(MAX(cal.data)) AS INTEGER) AS recencia_dias
+        CAST(
+            ROUND(julianday(r.dt_ref) - julianday(MAX(cal.data)))
+            AS INTEGER
+        ) AS recencia_dias
     FROM vendas v
     JOIN calendario cal ON v.data_id = cal.data_id
     CROSS JOIN data_ref r
