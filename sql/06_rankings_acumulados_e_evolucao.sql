@@ -62,26 +62,32 @@ ORDER BY
 WITH receita_mensal_2025 AS (
     SELECT
         c.mes,
-        ROUND(SUM(v.receita), 2) AS receita_mes
+        SUM(v.receita) AS receita_mes
     FROM vendas v
     INNER JOIN calendario c
         ON v.data_id = c.data_id
     WHERE c.ano = 2025
-    GROUP BY 
+    GROUP BY
         c.mes
+),
+com_mes_anterior AS (
+    SELECT
+        mes,
+        receita_mes,
+        LAG(receita_mes) OVER (
+            ORDER BY mes ASC
+        ) AS receita_mes_anterior
+    FROM receita_mensal_2025
 )
 SELECT
     mes,
-    receita_mes,
-    LAG(receita_mes) OVER (
-        ORDER BY mes ASC
-    ) AS receita_mes_anterior,
+    ROUND(receita_mes, 2) AS receita_mes,
+    ROUND(receita_mes_anterior, 2) AS receita_mes_anterior,
     ROUND(
-        (
-            (receita_mes - LAG(receita_mes) OVER (ORDER BY mes ASC)) / LAG(receita_mes) OVER (ORDER BY mes ASC)
-        ) * 100.0,
+        (receita_mes - receita_mes_anterior) * 100.0
+        / NULLIF(receita_mes_anterior, 0),
         2
     ) AS variacao_pct
-FROM receita_mensal_2025
+FROM com_mes_anterior
 ORDER BY
     mes ASC;
